@@ -1,0 +1,110 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+  background: linear-gradient(to right, #4facfe, #6a11cb);
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px;
+}
+
+.hero button {
+  background: purple;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+}
+
+/* Projects */
+#projects {
+  text-align: center;
+  padding: 40px;
+}
+
+#projectList {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.project {
+  background: #eee;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.project button {
+  margin: 5px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background: purple;
+  color: white;
+}
+
+/* Contact */
+#contact {
+  text-align: center;
+  padding: 40px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+form input, form textarea {
+  width: 300px;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+form textarea {
+  height: 80px;
+}
+
+form button {
+  background: orange;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+}
+
+.footer {
+  margin-top: 20px;
+}
+.project:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
